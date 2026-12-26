@@ -104,7 +104,6 @@ Raw Audio (.wav, 16 kHz mono)
 
 ## Evaluation Metrics & Results
 
-> *Update this table with your printed output from Section 10 after running on Colab/Kaggle.*
 
 | Model | Training RMSE *(Compulsory)* | 5-Fold CV RMSE | CV MAE | CV Pearson `r` |
 | :--- | :---: | :---: | :---: | :---: |
