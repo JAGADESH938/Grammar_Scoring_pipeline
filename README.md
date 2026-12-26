@@ -108,7 +108,7 @@ Raw Audio (.wav, 16 kHz mono)
 
 | Model | Training RMSE *(Compulsory)* | 5-Fold CV RMSE | CV MAE | CV Pearson `r` |
 | :--- | :---: | :---: | :---: | :---: |
-| `1_Ridge_Acoustic` | *TBD* | *TBD* | *TBD* | *TBD* |
+| `1_Ridge_Acoustic` | 0.7804 | 0.8424 | 0.6724 | 0.7332 |
 | `2_Ridge_Tab_TFIDF` | *TBD* | *TBD* | *TBD* | *TBD* |
 | `3_Ridge_RoBERTa_MM` | *TBD* | *TBD* | *TBD* | *TBD* |
 | `4_LightGBM_Stack` | *TBD* | *TBD* | *TBD* | *TBD* |
