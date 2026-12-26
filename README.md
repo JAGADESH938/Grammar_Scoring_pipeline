@@ -111,7 +111,7 @@ Raw Audio (.wav, 16 kHz mono)
 | `2_Ridge_Tab_TFIDF` | 0.4757 | 0.6703 | 0.5234 | 0.8410 |
 | `3_Ridge_RoBERTa_MM` | 0.5155 | 0.6352 | 0.4937 | 0.8584 |
 | `4_LightGBM_Stack` | 0.2585 | 0.5865 | 0.4413 | 0.8809|
-| `5_CatBoost_Stack` | *TBD* | *TBD* | *TBD* | *TBD* |
+| `5_CatBoost_Stack` | 0.3574 | 0.5731 | 0.4434 | 0.8870 |
 | **`6_Weighted_Ensemble`** | **`TBD`** | **`TBD`** | **`TBD`** | **`TBD`** |
 
 ### Visualizations Included in the Notebook
