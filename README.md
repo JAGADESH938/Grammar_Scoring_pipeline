@@ -109,7 +109,7 @@ Raw Audio (.wav, 16 kHz mono)
 | :--- | :---: | :---: | :---: | :---: |
 | `1_Ridge_Acoustic` | 0.7804 | 0.8424 | 0.6724 | 0.7332 |
 | `2_Ridge_Tab_TFIDF` | 0.4757 | 0.6703 | 0.5234 | 0.8410 |
-| `3_Ridge_RoBERTa_MM` | *TBD* | *TBD* | *TBD* | *TBD* |
+| `3_Ridge_RoBERTa_MM` | 0.5155 | 0.6352 | 0.4937 | 0.8584 |
 | `4_LightGBM_Stack` | *TBD* | *TBD* | *TBD* | *TBD* |
 | `5_CatBoost_Stack` | *TBD* | *TBD* | *TBD* | *TBD* |
 | **`6_Weighted_Ensemble`** | **`TBD`** | **`TBD`** | **`TBD`** | **`TBD`** |
